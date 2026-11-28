@@ -86,14 +86,12 @@ WSGI_APPLICATION = 'investments_tracker_app.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': os.environ.get('POSTGRES_DB_NAME', "postgres"),
-        'USER': os.environ.get('POSTGRES_DB_USER', "postgres"),
-        'PASSWORD': os.environ.get('POSTGRES_DB_PASSWORD', "postgres"),
-        'HOST': os.environ.get('POSTGRES_DB_HOST', "app-postgresDB"),
-        'PORT': os.environ.get('POSTGRES_DB_PORT', "5432"),
+      'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
+
+
 
 
 # Password validation
